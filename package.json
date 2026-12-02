@@ -1,0 +1,27 @@
+{
+  "name": "kb-gap-loop",
+  "version": "0.1.0",
+  "description": "A human-approved improvement loop for an AI support assistant: find knowledge gaps, draft grounded fixes with Claude, approve, publish, measure.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Iñaki Manosalvas",
+  "scripts": {
+    "loop": "tsx src/cli.ts",
+    "demo": "tsx src/cli.ts demo --offline",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

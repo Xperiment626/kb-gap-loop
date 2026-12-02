@@ -1,0 +1,105 @@
+[
+  {
+    "id": "seed-1",
+    "question": "What does the Team plan cost?",
+    "expect": "answer",
+    "must_contain": [
+      "$8"
+    ]
+  },
+  {
+    "id": "seed-2",
+    "question": "My password reset link doesn't work anymore",
+    "expect": "answer",
+    "must_contain": [
+      "30 minutes"
+    ]
+  },
+  {
+    "id": "seed-3",
+    "question": "How long is an invitation valid?",
+    "expect": "answer",
+    "must_contain": [
+      "7 days"
+    ]
+  },
+  {
+    "id": "gap-refund-1",
+    "question": "We were charged 10 days ago for the first time, can we get our money back?",
+    "expect": "answer",
+    "must_contain": [
+      "14 days"
+    ]
+  },
+  {
+    "id": "gap-refund-2",
+    "question": "Is the annual plan refundable if we cancel after a few months?",
+    "expect": "answer",
+    "must_contain": [
+      "prorated"
+    ]
+  },
+  {
+    "id": "gap-sso-1",
+    "question": "Which identity providers work with SAML SSO?",
+    "expect": "answer",
+    "must_contain": [
+      "Okta"
+    ]
+  },
+  {
+    "id": "gap-sso-2",
+    "question": "Is single sign-on included in the Team plan?",
+    "expect": "answer",
+    "must_contain": [
+      "Business"
+    ]
+  },
+  {
+    "id": "gap-export-1",
+    "question": "How can I export the whole workspace?",
+    "expect": "answer",
+    "must_contain": [
+      "Settings > Data > Export"
+    ]
+  },
+  {
+    "id": "gap-export-2",
+    "question": "Are attachments included in the data export?",
+    "expect": "answer",
+    "must_contain": [
+      "not included"
+    ]
+  },
+  {
+    "id": "gap-api-1",
+    "question": "How many API requests per minute can a Business token make?",
+    "expect": "answer",
+    "must_contain": [
+      "300"
+    ]
+  },
+  {
+    "id": "gap-delete-1",
+    "question": "Can a deleted workspace be recovered?",
+    "expect": "answer",
+    "must_contain": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "oos-1",
+    "question": "Do you have a Gantt chart view?",
+    "expect": "unknown"
+  },
+  {
+    "id": "oos-2",
+    "question": "What's the weather in Quito today?",
+    "expect": "unknown"
+  },
+  {
+    "id": "oos-3",
+    "question": "Can you give me a discount code?",
+    "expect": "unknown"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kb-plans",
+    "title": "Plans and pricing",
+    "body": "Tasko has three plans. Free: up to 3 projects and 5 members. Team: $8 per member per month, unlimited projects. Business: $15 per member per month, adds SSO, audit log and priority support. Annual billing saves 20%.",
+    "version": 1
+  },
+  {
+    "id": "kb-password",
+    "title": "Reset your password",
+    "body": "On the sign-in page click 'Forgot password' and enter your work email. The reset link expires after 30 minutes. If your company uses SSO, reset the password with your identity provider instead.",
+    "version": 1
+  },
+  {
+    "id": "kb-invite",
+    "title": "Invite teammates",
+    "body": "Workspace admins can invite people from Settings > Members > Invite. Invitations expire after 7 days. On the Free plan a workspace can have at most 5 members.",
+    "version": 1
+  },
+  {
+    "id": "kb-projects",
+    "title": "Create and archive projects",
+    "body": "Create a project with the + button in the sidebar. Archive it from Project settings > Archive. Archived projects are read-only and can be restored at any time by an admin.",
+    "version": 1
+  },
+  {
+    "id": "kb-notifications",
+    "title": "Email and push notifications",
+    "body": "Each member controls notifications in Profile > Notifications. You can choose instant, daily digest or off, separately for email and mobile push.",
+    "version": 1
+  }
+]
