@@ -1,5 +1,7 @@
 # kb-gap-loop
 
+[![ci](https://github.com/Xperiment626/kb-gap-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/Xperiment626/kb-gap-loop/actions/workflows/ci.yml)
+
 **A support assistant that gets better every week, with a person approving every change.**
 
 When an AI help-center assistant can't answer something, that question is the most useful data you have. `kb-gap-loop` turns those misses into reviewed, grounded knowledge-base articles. It only ships them when the eval set says the assistant got better and not worse.
